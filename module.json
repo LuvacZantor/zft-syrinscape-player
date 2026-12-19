@@ -1,0 +1,34 @@
+{
+  "id": "zft-syrinscape-player",
+  "title": "ZFT Syrinscape Player",
+  "version": "14.0.0-dev.1",
+  "authors": [
+    {
+      "name": "Luvac Zantor",
+      "discord": "Luvac Zantor"
+    },
+    {
+      "name": "MetaMorphic Digital / Zhell (original integration)"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14.364",
+    "maximum": "14"
+  },
+  "esmodules": [
+    "./setup.mjs",
+    "./lib/integration.js",
+    "./lib/player.js"
+  ],
+  "styles": [
+    "styles/styles.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "languages/en.json"
+    }
+  ],
+  "url": "https://github.com/LuvacZantor/zft-syrinscape-player"
+}

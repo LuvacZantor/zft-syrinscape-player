@@ -1,0 +1,37 @@
+{
+  "name": "zft-syrinscape-player",
+  "version": "14.0.0-dev.1",
+  "description": "ZFT Syrinscape Player",
+  "scripts": {
+    "build": "rollup -c rollup.config.mjs",
+    "createSymlinks": "node ./tools/create-symlinks.mjs",
+    "postinstall": "npm run createSymlinks",
+    "lint": "eslint setup.mjs scripts/* templates/**/*",
+    "lint:fix": "eslint --fix setup.mjs scripts/* templates/**/*",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LuvacZantor/zft-syrinscape-player.git"
+  },
+  "keywords": [
+    "fvtt",
+    "module"
+  ],
+  "bugs": {
+    "url": "https://github.com/LuvacZantor/zft-syrinscape-player/issues"
+  },
+  "homepage": "https://github.com/LuvacZantor/zft-syrinscape-player",
+  "devDependencies": {
+    "@html-eslint/eslint-plugin": "^0.26.0",
+    "@html-eslint/parser": "^0.26.0",
+    "@stylistic/eslint-plugin": "^4.3.0",
+    "eslint": "^9.27.0",
+    "rollup": "^4.17.2",
+    "typescript": "^5.8.3",
+    "typescript-eslint": "^8.32.1"
+  },
+  "dependencies": {
+    "eslint-plugin-jsdoc": "^51.4.1"
+  }
+}
